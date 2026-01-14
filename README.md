@@ -81,6 +81,19 @@ Supported clients:
 
 ## Configuration
 
+### API Integration Guide
+
+This guide explains how to integrate an external API into your Node.js project.
+
+## Setup
+
+1. **Install dependencies:**
+
+   First, install the required API client dependencies:
+
+   ```bash
+   npm install axios
+
 ### Required Settings
 
 - L1 Configuration:
